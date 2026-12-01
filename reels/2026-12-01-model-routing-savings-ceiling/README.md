@@ -70,8 +70,9 @@ vendor. The model that never answers cannot find that share for you.
 ## Source
 
 `film/modules/` is the exact film source as pushed to the Motion artifact's store (verified byte for
-byte against the store after pushing). Fonts, the paper wall, the brand logo and the stickers come
-from `SathyamoorthyKGit/ai4reallife-video`:
+byte against the store after pushing), and `film/assets/` holds the 21 files it loads, so the film can
+be rebuilt from this directory alone. Each asset is byte-identical to its original in
+`SathyamoorthyKGit/ai4reallife-video`:
 
 - `library/fonts/` - Allenoire-400, Morven-400, Regarn 100/400/700/900
 - `library/brand/` - `paper2.webp`, `logo.webp`
