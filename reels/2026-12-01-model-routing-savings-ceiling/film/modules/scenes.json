@@ -1,0 +1,83 @@
+{
+ "v": 1,
+ "stage": "final",
+ "look": "Sathya's AI for Real Life collage reel series: white paper-texture wall with grey vignette and drifting window / spot / soft / dark light; full-colour pop-art sticker cut-outs pinned with heavy soft drop shadows; brand accents pink #FB3779 and blue #3C46FD only; pro camera rig travelling a tall world with parallax back plane, handheld drift, dutch tilts, snap punch-ins and whip cuts; Morven kicker over huge Allenoire headlines with random-letter reveals, Regarn Black tapes, stamps and nodes, hand-drawn pink wires and arrows; a ghost outline word behind every scene; AI for Real Life logo end card. Fonts are Sathya's files: Allenoire-400, Morven-400, Regarn 100/400/700/900. Instagram Reel 9:16, cut to the 01 Dec 2026 model-routing script's timecodes, no voice-over, SFX-only score, text inside the Reels safe zone. rich",
+ "palettes": [
+  [
+   "#D6D6D6",
+   "#FB3779",
+   "#2A2A2A",
+   "#3C46FD"
+  ]
+ ],
+ "theirs": 1,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "background": "#D6D6D6",
+ "fonts": {
+  "sans": "plus-jakarta-sans"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "name": "It never answers",
+   "dur": 5.0,
+   "desc": "Frame 0 mid-action: the camera pulls out off an open model card while the parameter count finishes climbing to 8 B; a stamp slams ON PURPOSE."
+  },
+  {
+   "id": "flat",
+   "name": "One cheap rate",
+   "dur": 9.0,
+   "desc": "An invoice of five jobs, easy and hard alike, each stamped with the same flat rate; the camera tilts down to a quality gauge dropping."
+  },
+  {
+   "id": "sorts",
+   "name": "It only sorts",
+   "dur": 5.0,
+   "desc": "A request slides into a small ink decision box and what comes out is a drawn pink arrow, not text; the answer bubble is crossed off."
+  },
+  {
+   "id": "lanes",
+   "name": "Three destinations",
+   "dur": 7.0,
+   "desc": "One inbox fans out along three pink wires to a small model, a frontier model and a person."
+  },
+  {
+   "id": "bill",
+   "name": "A weighted average",
+   "dur": 9.0,
+   "desc": "Scales tip under the headline, then the camera tilts down and the cost formula builds a term at a time; THE MIX DECIDES is stamped."
+  },
+  {
+   "id": "ratio",
+   "name": "3.66 times",
+   "dur": 7.0,
+   "desc": "The cost-saving ratio counts up to 3.66x and is ringed in pink, with the quality and benchmark rows under it and the paper's table cited."
+  },
+  {
+   "id": "mix",
+   "name": "Mostly easy",
+   "dur": 4.0,
+   "desc": "A blue disc lands whole, then a small pink HARD wedge carves out of it: the router was not clever, the traffic was easy."
+  },
+  {
+   "id": "wrong",
+   "name": "Sorted by category",
+   "dur": 8.5,
+   "desc": "EASY and HARD are struck out and CODE, MATH, OTHER slam in their place; below, two misroutes run the wrong way down pink arrows."
+  },
+  {
+   "id": "audit",
+   "name": "Your savings ceiling",
+   "dur": 7.5,
+   "desc": "Four sampled requests get tagged easy or hard, then a blue bar climbs and stops dead under a dashed pink ceiling; MEASURE FIRST is stamped."
+  },
+  {
+   "id": "brand",
+   "name": "AI for Real Life",
+   "dur": 2.4,
+   "desc": "End card: the AI for Real Life logo pops onto the brand blue."
+  }
+ ]
+}
