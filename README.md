@@ -12,3 +12,4 @@ Style, fonts, SFX library and the nine reference reels live in
 | Reel | Date | Topic |
 |---|---|---|
 | [2026-11-24](reels/2026-11-24-ai-prompt-canary-tokens/) | 24 Nov 2026 | AI prompt canary tokens |
+| [2026-12-02](reels/2026-12-02-ai-act-marking-stripped-pipeline/) | 2 Dec 2026 | EU AI Act Article 50 marking, and the pipeline that strips it |

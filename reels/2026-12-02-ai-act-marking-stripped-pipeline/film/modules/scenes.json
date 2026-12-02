@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "stage": "final",
+ "look": "Sathya's AI for Real Life collage reel series: white paper-texture wall with grey vignette and drifting window / spot / soft / dark light; black-and-white halftone sticker cut-outs pinned with heavy soft drop shadows; brand accents pink #FB3779 and blue #3C46FD only; pro camera rig travelling a tall world with parallax back plane, handheld drift, dutch tilts, snap punch-ins and whip cuts; Morven kicker over huge Allenoire headlines with random-letter reveals, Regarn Black tapes, stamps and nodes, hand-drawn pink wires and arrows; a ghost outline word behind every scene; AI for Real Life logo end card. Fonts are Sathya's files: Allenoire-400, Morven-400, Regarn 100/400/700/900. Instagram Reel 9:16, cut to the 2 Dec 2026 EU AI Act Article 50 marking script's timecodes, no voice-over, SFX-only score, text inside the Reels safe zone. rich",
+ "palettes": [["#D6D6D6", "#FB3779", "#2A2A2A", "#3C46FD"]],
+ "theirs": 1,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "background": "#D6D6D6",
+ "fonts": { "sans": "plus-jakarta-sans" },
+ "scenes": [
+  { "id": "hook", "dur": 5.0, "name": "The mark is gone", "desc": "Frame 0 mid-action: an upload bar runs under a full content-credentials panel; it completes, the rows wipe away to No credentials found, and a stamp lands - Pipeline deleted it." },
+  { "id": "today", "dur": 5.0, "name": "2 Dec 2026", "desc": "The camera whips down onto the date; an Article 50 (2) tape slams, a calendar and a rulebook pop in and two obligation cards land - mark the output, machine-readable." },
+  { "id": "vendor", "dur": 5.0, "name": "Vendor problem", "desc": "Marking and detection fly across into a filing-cabinet drawer and the scene is stamped Filed." },
+  { "id": "split", "dur": 5.0, "name": "Two mechanisms", "desc": "A tuning fork pops in and a drawn pink line splits the frame: Metadata, detachable on the left; Pixels, durable on the right, with a pattern already running in the grid." },
+  { "id": "tag", "dur": 9.0, "name": "Beside the pixels", "desc": "A file container is drawn as a box full of pixels; the signed manifest hangs off the outside on a pink string. The camera tilts to the cross-section and stamps Not inside." },
+  { "id": "strip", "dur": 9.0, "name": "A new container", "desc": "A copier rebuilds the file as a new container and the manifest tag falls away. The camera tilts to the signature's two claims: record not altered, ticked; record still there, crossed out." },
+  { "id": "mark", "dur": 9.0, "name": "Inside the pixels", "desc": "A pattern wakes inside a pixel grid under the loupe, then three copies - screenshot, crop, compress - keep pulsing. Stamp: the mark is the image." },
+  { "id": "both", "dur": 5.0, "name": "Both layers", "desc": "Two layer bars, Tag in blue and Pattern in pink, slide over one asset and a drawn bracket joins them." },
+  { "id": "fine", "dur": 5.0, "name": "The ceiling", "desc": "For text the exemption is earned: substantive human review and a named person. The ceiling counts up to 15M beside a pair of scales." },
+  { "id": "close", "dur": 4.0, "name": "Check one asset", "desc": "Back on the empty credential panel; a pointing hand reaches the Verify button and it turns pink." },
+  { "id": "brand", "dur": 2.4, "name": "AI for Real Life", "desc": "End card: the AI for Real Life logo pops onto the brand blue." }
+ ]
+}
