@@ -12,3 +12,4 @@ Style, fonts, SFX library and the nine reference reels live in
 | Reel | Date | Topic |
 |---|---|---|
 | [2026-11-24](reels/2026-11-24-ai-prompt-canary-tokens/) | 24 Nov 2026 | AI prompt canary tokens |
+| [2026-12-03](reels/2026-12-03-moe-active-vs-total-parameters/) | 3 Dec 2026 | Active vs total parameters: why a free 1.1T model still needs the GPUs |
