@@ -11,4 +11,5 @@ Style, fonts, SFX library and the nine reference reels live in
 
 | Reel | Date | Topic |
 |---|---|---|
+| [2026-12-05](reels/2026-12-05-guardrails-decay-long-conversations/) | 5 Dec 2026 | Safety guardrails decay over long conversations |
 | [2026-11-24](reels/2026-11-24-ai-prompt-canary-tokens/) | 24 Nov 2026 | AI prompt canary tokens |

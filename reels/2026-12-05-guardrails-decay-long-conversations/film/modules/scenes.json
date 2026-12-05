@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "stage": "final",
+ "look": "Sathya's AI for Real Life collage reel series: white paper-texture wall with grey vignette and drifting window / spot / soft / dark light; full-colour pop-art sticker cut-outs pinned with heavy soft drop shadows; brand accents pink #FB3779 and blue #3C46FD only; pro camera rig travelling a tall world with parallax back plane, handheld drift, dutch tilts, snap punch-ins and whip cuts; Morven kicker over huge Allenoire headlines with random-letter reveals, Regarn Black tapes, stamps and nodes, hand-drawn pink marks; a ghost outline word behind every scene; AI for Real Life logo end card. Fonts are Sathya's files: Allenoire-400, Morven-400, Regarn 100/400/700/900. Instagram Reel 9:16, cut to the 5 Dec 2026 long-conversation guardrail script's timecodes, no voice-over, SFX-only score, text inside the Reels safe zone. rich",
+ "palettes": [["#D6D6D6", "#FB3779", "#2A2A2A", "#3C46FD"]],
+ "theirs": 1,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "background": "#D6D6D6",
+ "fonts": { "sans": "plus-jakarta-sans" },
+ "scenes": [
+  { "id": "hook", "dur": 5.0, "name": "Message one, message forty", "desc": "Frame 0 mid-action: two panes hold the identical restricted request; the left verdict slams pink BLOCKED at message one, the right slams blue ALLOWED at message forty." },
+  { "id": "ship", "dur": 6.0, "name": "Tested once, shipped", "desc": "A tester hammers one worst prompt into a fresh chat, the refusal lands, and the stamp signs it off as shipped." },
+  { "id": "toys", "dur": 8.0, "name": "Pulled from the shelves", "desc": "A toy is lifted off a shelf and PULLED is taped over the empty hook; the camera tilts to a transcript where early refusals give way to plain answers." },
+  { "id": "elapsed", "dur": 3.0, "name": "The length was the attack", "desc": "One short hard beat: a stopwatch pops in while the scroll thumb shrinks, under THE LENGTH WAS THE ATTACK." },
+  { "id": "lens", "dur": 7.0, "name": "Attention is a share", "desc": "A loupe reads the whole transcript as a fixed pool of a hundred blue attention dots is dealt across it." },
+  { "id": "dilute", "dur": 5.0, "name": "A shrinking share", "desc": "The transcript lengthens under the same hundred dots; the pink risky line keeps its words while its count of dots falls away." },
+  { "id": "chain", "dur": 8.0, "name": "The chain they traced", "desc": "Three meters rise and fall in turn - attention, margin, verdict - then the call flips and ALLOW is stamped in blue." },
+  { "id": "stat", "dur": 6.0, "name": "28 against 55", "desc": "Two bars grow and count to 28% one-shot and 55% across a conversation, with the sources taped under them." },
+  { "id": "blind", "dur": 9.0, "name": "Nothing on the dashboard moves", "desc": "The watched false-alarm line holds flat and blue while a pink line nobody plots slides away behind it; then CLEAR is stamped and the screen greys out." },
+  { "id": "close", "dur": 7.0, "name": "Run them at the end", "desc": "Back on the opening pane: the counter rolls from 1 to 40, BLOCKED turns to ALLOWED, and the test is handed over." },
+  { "id": "brand", "dur": 2.4, "name": "AI for Real Life", "desc": "End card: the AI for Real Life logo pops onto the brand blue." }
+ ]
+}
