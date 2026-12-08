@@ -12,3 +12,4 @@ Style, fonts, SFX library and the nine reference reels live in
 | Reel | Date | Topic |
 |---|---|---|
 | [2026-11-24](reels/2026-11-24-ai-prompt-canary-tokens/) | 24 Nov 2026 | AI prompt canary tokens |
+| [2026-12-08](reels/2026-12-08-git-config-hooks-agent-sandbox/) | 8 Dec 2026 | Git config hooks defeat the agent sandbox |
