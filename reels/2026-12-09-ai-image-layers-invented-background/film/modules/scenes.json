@@ -1,0 +1,89 @@
+{
+ "v": 1,
+ "stage": "final",
+ "look": "Sathya's AI for Real Life collage reel series: paper-texture wall with grey vignette and drifting window / spot / soft / dark light; halftone and pop-art sticker cut-outs with heavy soft drop shadows; brand accents pink #FB3779 and blue #3C46FD only; pro camera rig travelling a tall world with parallax back plane, handheld drift, dutch tilts, snap punch-ins and whip cuts; Morven kicker over huge Allenoire headlines with random-letter reveals, Regarn Black tapes, stamps and nodes; a ghost outline word behind every scene; AI for Real Life logo end card. Fonts: Allenoire-400, Morven-400, Regarn 100/400/700/900. Instagram Reel 9:16, cut to the 9 Dec 2026 AI-image-layers script's timecodes, no voice-over, SFX-only score, text inside the Reels safe zone. rich",
+ "palettes": [
+  [
+   "#D6D6D6",
+   "#FB3779",
+   "#2A2A2A",
+   "#3C46FD"
+  ]
+ ],
+ "theirs": 1,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "background": "#D6D6D6",
+ "fonts": {
+  "sans": "plus-jakarta-sans"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "name": "The wall isn't real",
+   "dur": 5,
+   "desc": "Frame 0 mid-action: a blue product bottle is already lifting off its photo print under the headline THIS WALL ISN'T REAL; it flies up and away, leaving a seamless wall outlined in pink dashes, and an INVENTED stamp lands on it."
+  },
+  {
+   "id": "split",
+   "name": "Three layers",
+   "dur": 6,
+   "desc": "A release ticket names the model and its 8 Dec 2026 ship date; one flat photo splits in perspective into three sheets - text, objects, background - each tagged as it lands."
+  },
+  {
+   "id": "stored",
+   "name": "Stored data",
+   "dur": 8,
+   "desc": "A generic layers panel slams in under the word Photoshop; the top retouch layer's eye switches off and the camera photo underneath stays - every layer is stored data."
+  },
+  {
+   "id": "grid",
+   "name": "Never recorded",
+   "dur": 5,
+   "desc": "The photo as a grid of pixels; the bottle's cells lift away and leave black, empty cells - NO DATA - never recorded."
+  },
+  {
+   "id": "madeup",
+   "name": "Make it up",
+   "dur": 6,
+   "desc": "Pulling out of the black hole, a pen paints the missing cells one by one in plausible wall colours - the model makes it up."
+  },
+  {
+   "id": "layer0",
+   "name": "Layer 0 is predicted",
+   "dur": 6,
+   "desc": "Source and layer 0 side by side: a pink shelf line hidden behind the bottle is guessed back at the wrong height; developer guides warn it can differ from the source."
+  },
+  {
+   "id": "poster",
+   "name": "Fine for a poster",
+   "dur": 5,
+   "desc": "A sale poster swings on its pins; a pink tick draws and a FINE stamp lands - invented pixels are fine here."
+  },
+  {
+   "id": "records",
+   "name": "When it's a record",
+   "dur": 5,
+   "desc": "A property blueprint and an insurance-claim clipboard pop up with pink warning discs; A RECORD - where what was behind matters."
+  },
+  {
+   "id": "cap",
+   "name": "Max six layers",
+   "dur": 7,
+   "desc": "A busy street sticker peels into six stacked layer sheets; the sixth holds three people at once, lassoed in pink - grouped, not separated."
+  },
+  {
+   "id": "close",
+   "name": "Hide. Check. Then ship.",
+   "dur": 7,
+   "desc": "Hide every foreground layer, check the background with a loupe, and a stamp hand marks it DRAFT; that wall was never photographed."
+  },
+  {
+   "id": "brand",
+   "name": "AI for Real Life",
+   "dur": 2.4,
+   "desc": "End card: the AI for Real Life logo pops onto the brand blue."
+  }
+ ]
+}
