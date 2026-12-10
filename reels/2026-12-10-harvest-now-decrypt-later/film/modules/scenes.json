@@ -1,0 +1,89 @@
+{
+ "v": 1,
+ "stage": "final",
+ "look": "Sathya's AI for Real Life collage reel series: white paper-texture wall with grey vignette and drifting window / spot / soft light; full-colour pop-art sticker cut-outs pinned with heavy soft drop shadows; brand accents pink #FB3779 and blue #3C46FD only; pro camera rig travelling a tall world with parallax back plane, handheld drift, dutch tilts, snap punch-ins and whip cuts; Morven kicker over huge Allenoire headlines with random-letter reveals, Regarn Black tapes, stamps and nodes, hand-drawn pink wires and arrows; a ghost outline word behind every scene; AI for Real Life logo end card. Fonts are Sathya's files: Allenoire-400, Morven-400, Regarn 100/400/700/900. Instagram Reel 9:16, cut to the 10 Dec 2026 harvest-now-decrypt-later script's timecodes, no voice-over, SFX-only score, text inside the Reels safe zone. rich",
+ "palettes": [
+  [
+   "#D6D6D6",
+   "#FB3779",
+   "#2A2A2A",
+   "#3C46FD"
+  ]
+ ],
+ "theirs": 1,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "background": "#D6D6D6",
+ "fonts": {
+  "sans": "plus-jakarta-sans"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "name": "Recorded today",
+   "dur": 5.0,
+   "desc": "Frame 0 mid-action: a padlocked laptop with a REC dot blinking beside it, RECORDED TODAY above, a timeline marker sliding from today towards 2030?; a stamp slams OPENED LATER?"
+  },
+  {
+   "id": "statement",
+   "name": "The joint statement",
+   "dur": 9.0,
+   "desc": "A lower third for the 5 Dec 2026 joint statement, the document sticker with Anthropic and OpenAI name tapes slammed on; tilt down to WEAK SPOTS in some internet crypto, an ALGORITHMS NOT DISCLOSED stamp and a no-immediate-threat tag."
+  },
+  {
+   "id": "backward",
+   "name": "It fails backward",
+   "dur": 5.0,
+   "desc": "The calendar with PATCH DAY circled in pink and a ticking clock; IT FAILS BACKWARD, and a pink arrow turns the timeline round from the break back over the recorded traffic."
+  },
+  {
+   "id": "exchange",
+   "name": "A key exchange",
+   "dur": 6.0,
+   "desc": "Two laptops swap numbers in the open (public math) and each ends up holding the same key; ONE SECRET KEY stamp."
+  },
+  {
+   "id": "tap",
+   "name": "Anyone can record it",
+   "dur": 3.0,
+   "desc": "Handshake and traffic ride a blue wire; a figure in a coat and a copier tap it and copies fly into the vault."
+  },
+  {
+   "id": "hndl",
+   "name": "Harvest now, decrypt later",
+   "dur": 10.0,
+   "desc": "Years tick over to 20XX beside the vault, the padlock (the math) cracks, the key jumps into the vault and every file opens; tilt down to HARVEST NOW, DECRYPT LATER."
+  },
+  {
+   "id": "forward",
+   "name": "Forward secrecy",
+   "dur": 6.0,
+   "desc": "A blue forward-secrecy shield bounces a stolen server key, then broken math walks straight through and cracks it; WON'T SAVE YOU."
+  },
+  {
+   "id": "lifetime",
+   "name": "Data lifetime",
+   "dur": 3.0,
+   "desc": "YOUR DEADLINE = DATA LIFETIME over three example bars (M&A 3 yrs, contracts 7 yrs, health 20+ yrs) and a stopwatch."
+  },
+  {
+   "id": "hybrid",
+   "name": "Hybrid key exchange",
+   "dur": 7.0,
+   "desc": "Two padlocks, CLASSIC and ML-KEM, lean together; a hammer fails on each; MUST BREAK BOTH, with the NIST 2024 tag."
+  },
+  {
+   "id": "check",
+   "name": "Check for MLKEM",
+   "dur": 7.0,
+   "desc": "A generic dev-tools Security panel types X25519MLKEM768 with MLKEM circled; back to the REC dot: NO MLKEM? COULD BE OPENED LATER."
+  },
+  {
+   "id": "brand",
+   "name": "AI for Real Life",
+   "dur": 2.4,
+   "desc": "End card: the AI for Real Life logo pops onto the brand blue."
+  }
+ ]
+}
