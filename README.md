@@ -12,3 +12,4 @@ Style, fonts, SFX library and the nine reference reels live in
 | Reel | Date | Topic |
 |---|---|---|
 | [2026-11-24](reels/2026-11-24-ai-prompt-canary-tokens/) | 24 Nov 2026 | AI prompt canary tokens |
+| [2026-12-11](reels/2026-12-11-text-extraction-strips-attribution/) | 11 Dec 2026 | The cleaner that deletes the author (text extraction strips attribution) |

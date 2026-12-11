@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "stage": "final",
+ "look": "Sathya's AI for Real Life collage reel series: white paper-texture wall with grey vignette and drifting window / spot / soft light; halftone and pop-art sticker cut-outs pinned with heavy soft drop shadows; brand accents pink #FB3779 and blue #3C46FD only; pro camera rig travelling a tall world with parallax back plane, handheld drift, dutch tilts, snap punch-ins and whip cuts; Morven kicker over huge Allenoire headlines with random-letter reveals, Regarn Black tapes, stamps and nodes; a ghost outline word behind every scene; AI for Real Life logo end card. Fonts are Sathya's files: Allenoire-400, Morven-400, Regarn 100/400/700/900. Instagram Reel 9:16, cut to the 11 Dec 2026 cleaner-deletes-the-author script's timecodes, no voice-over, SFX-only score, text inside the Reels safe zone. rich",
+ "palettes": [["#D6D6D6", "#FB3779", "#2A2A2A", "#3C46FD"]],
+ "theirs": 1,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "background": "#D6D6D6",
+ "fonts": { "sans": "plus-jakarta-sans" },
+ "scenes": [
+  { "id": "hook", "name": "Author: deleted", "dur": 4.0, "desc": "Frame 0 mid-action: a news article whose byline and copyright footer dissolve letter by letter while the body paragraphs slide into a TRAINING DATA drawer; AUTHOR: DELETED stamp." },
+  { "id": "court", "name": "The appeals court", "dur": 10.0, "desc": "Lower third for the 2nd Circuit, 4 Dec 2026, 2-1; courthouse and gavel, Raw Story + AlterNet v. OpenAI tapes, LAWSUIT REVIVED; tilt down to BYLINES STRIPPED (alleged), ALLEGED - NOT DECIDED stamp, nothing is proven yet." },
+  { "id": "cleaner", "name": "Who decides what's content", "dur": 5.0, "desc": "A hand clicks a CLEAN HTML button and the page is fed into a shredder; WHO DECIDES WHAT'S CONTENT?" },
+  { "id": "score", "name": "Every block is scored", "dur": 12.0, "desc": "The page split into blocks with score bars (plain text vs links + markup); a keep line; byline, nav links and footer fall short, are struck and slide away; tilt down to LONG PARAGRAPHS STAY / BYLINES + COPYRIGHT GET CUT with a gauge and SCORED AS NOISE." },
+  { "id": "nobody", "name": "No one chose this", "dur": 4.0, "desc": "A man dozing at an automatic button while the shredder eats a byline and a copyright notice on its own; NO ONE CHOSE THIS, the scoring does it." },
+  { "id": "law", "name": "Harm enough", "dur": 11.0, "desc": "A copier makes a second copy of the page under a gavel: copy made in extraction, HARM ENOUGH for the case to proceed; tilt down to $2,500-$25,000 per violation (17 U.S.C. section 1203) and an INTENT: UNDECIDED stamp." },
+  { "id": "yours", "name": "Your knowledge base", "dur": 7.0, "desc": "Your intranet files hop through the same shredder into a vector database: SAME CLEANERS; tilt down to CAN'T CREDIT IT over a stored page with empty attribution slots." },
+  { "id": "check", "name": "Check one chunk", "dur": 8.0, "desc": "A stored chunk opened as JSON: text filled, author/source/licence empty and ringed; tilt down to the loop line: it kept the article, THREW AWAY THE AUTHOR, NAME: GONE." },
+  { "id": "brand", "name": "AI for Real Life", "dur": 2.4, "desc": "End card: the AI for Real Life logo pops onto the brand blue." }
+ ]
+}
