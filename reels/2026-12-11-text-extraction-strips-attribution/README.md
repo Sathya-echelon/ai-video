@@ -8,7 +8,7 @@ with the `ai4rl-motion-reel` house style (paper collage, pink/blue, Allenoire/Mo
 | | |
 |---|---|
 | Film (Claude Motion) | https://claude.ai/artifact/82imWpzcGHbViNHpownTct |
-| Master | `AI_Cleaner_Deletes_Author_11Dec2026_1080x1920.mp4` - H.264 High 4.1, 1080x1920, 30 fps (1902 frames), yuv420p, AAC 48 kHz stereo 192 kbps, 63.4 s |
+| Master | `AI_Cleaner_Deletes_Author_11Dec2026_1080x1920.mp4` - H.264 High 4.1, 1080x1920, 30 fps (1902 frames), yuv420p, AAC 48 kHz stereo 192 kbps, 63.4 s, ~4.0 Mbps |
 | SFX stem | `Cleaner_Deletes_Author_SFX_stem.mp3` - 256 kbps, 48 kHz, -22.1 LUFS, peak -1.0 dBFS |
 | Voice-over | none (video + SFX only, as requested) |
 
