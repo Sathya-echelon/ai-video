@@ -1,0 +1,89 @@
+{
+ "v": 1,
+ "stage": "final",
+ "look": "Sathya's AI for Real Life collage reel series: white paper-texture wall with grey vignette and drifting window / spot / soft light; halftone and pop-art sticker cut-outs pinned with heavy soft drop shadows; brand accents pink #FB3779 and blue #3C46FD only; pro camera rig travelling a tall world with parallax back plane, handheld drift, dutch tilts, snap punch-ins and whip cuts; Morven kicker over huge Allenoire headlines with random-letter reveals, Regarn Black tapes, stamps and nodes; a ghost outline word behind every scene; AI for Real Life logo end card. Fonts are Sathya's files: Allenoire-400, Morven-400, Regarn 100/400/700/900. Instagram Reel 9:16, cut to the 12 Dec 2026 live-transcripts-are-drafts script's timecodes, no voice-over, SFX-only score, text inside the Reels safe zone. rich",
+ "palettes": [
+  [
+   "#D6D6D6",
+   "#FB3779",
+   "#2A2A2A",
+   "#3C46FD"
+  ]
+ ],
+ "theirs": 1,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "background": "#D6D6D6",
+ "fonts": {
+  "sans": "plus-jakarta-sans"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "name": "Same company, same day",
+   "dur": 5.0,
+   "desc": "Frame 0 mid-action: one sentence transcribed twice side by side; the LIVE panel is still streaming in with two words marked pink (contact, Perera), the RECORDING panel is clean; SAME COMPANY. SAME DAY.; LIVE: MORE MISTAKES stamp."
+  },
+  {
+   "id": "release",
+   "name": "Two models, one day",
+   "dur": 5.0,
+   "desc": "Lower third Google · 10 Dec 2026, two speech-to-text models; model cards Transcribe Live 1 (streaming) and Transcribe 1 (recorded); handset and document stack; one for live audio, one for recordings."
+  },
+  {
+   "id": "rates",
+   "name": "2.6% vs 2.2%",
+   "dur": 5.0,
+   "desc": "Google reports words wrong: 2.6% live/streaming and 2.2% recorded count up; stopwatch and stack; footnote tags Google-reported · Artificial Analysis and Different models, different tests."
+  },
+  {
+   "id": "guess",
+   "name": "Transcription is guessing",
+   "dur": 7.0,
+   "desc": "A cursor walks along a waveform; words pop out as it passes (please, send, the) and the last one is two guesses (contract? contact?); a magnifier follows; it guesses better with what comes next."
+  },
+  {
+   "id": "lookahead",
+   "name": "A fraction of a second",
+   "dur": 5.0,
+   "desc": "Live model: the cursor creeps, a thin blue lookahead window shows the only future audio it sees; HAS TO COMMIT WITHIN A FRACTION OF A SECOND; stopwatch; almost no future audio."
+  },
+  {
+   "id": "whole",
+   "name": "Both ways",
+   "dur": 5.0,
+   "desc": "Batch model: the whole waveform lights blue from the centre out, arrows run before and after; reads the entire recording, BOTH WAYS; loupe."
+  },
+  {
+   "id": "context",
+   "name": "Later words decide",
+   "dur": 10.0,
+   "desc": "Their / there hover over a gap until 'by the door.' arrives and locks THERE; tilt down to Call Mrs ___ with Perera / Pereira until the spelling arrives and locks Pereira; the next few seconds DECIDE IT; typist."
+  },
+  {
+   "id": "rewrite",
+   "name": "Saved: the draft?",
+   "dur": 9.0,
+   "desc": "A live caption streams, then rewrites contact to contract and Perera to Pereira; a floppy-disk save flashes once and a copy taken mid-rewrite pins below, still wrong; SAVED: THE DRAFT? stamp; kept the draft, not the correction."
+  },
+  {
+   "id": "rule",
+   "name": "Pick by what it is for",
+   "dur": 6.5,
+   "desc": "Two lanes: NEEDS A REPLY NOW to LIVE (voice agents, live captions) and BECOMES A RECORD to RE-RUN THE RECORDING (minutes, compliance calls, contracts)."
+  },
+  {
+   "id": "loop",
+   "name": "Record? Re-run it.",
+   "dur": 4.0,
+   "desc": "Back to the opening split screen; the recording's two words now marked blue; ACCURACY NEEDS THE FUTURE; RECORD? RE-RUN IT. stamp; that's why live makes more mistakes."
+  },
+  {
+   "id": "brand",
+   "name": "AI for Real Life",
+   "dur": 2.4,
+   "desc": "End card: the AI for Real Life logo pops onto the brand blue."
+  }
+ ]
+}
