@@ -8,7 +8,7 @@ with the `ai4rl-motion-reel` house style (paper collage, pink/blue, Allenoire/Mo
 | | |
 |---|---|
 | Film (Claude Motion) | https://claude.ai/artifact/HyuCF16rqrj3zmpJjyW2jW |
-| Master | `AI_Took_The_Bait_15Dec2026_1080x1920.mp4` - __SPEC__ |
+| Master | `AI_Took_The_Bait_15Dec2026_1080x1920.mp4` - H.264 High 4.1, 1080x1920, 30 fps (1932 frames), yuv420p, AAC 48 kHz stereo 192k, 64.4 s, ~3.6 Mbps, 29.2 MB, faststart |
 | SFX stem | `Bait_SFX_stem.mp3` - 256 kbps, 48 kHz, -21.6 LUFS, peak -0.9 dBFS |
 | Voice-over | none (video + SFX only, as requested) |
 
