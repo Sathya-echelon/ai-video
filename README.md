@@ -12,3 +12,4 @@ Style, fonts, SFX library and the nine reference reels live in
 | Reel | Date | Topic |
 |---|---|---|
 | [2026-11-24](reels/2026-11-24-ai-prompt-canary-tokens/) | 24 Nov 2026 | AI prompt canary tokens |
+| [2026-12-15](reels/2026-12-15-ai-agents-lured-by-shortcuts/) | 15 Dec 2026 | AI hackers took the bait (agents lured by shortcuts) |

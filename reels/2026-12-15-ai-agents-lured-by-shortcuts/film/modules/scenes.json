@@ -1,0 +1,89 @@
+{
+ "v": 1,
+ "stage": "final",
+ "look": "Sathya's AI for Real Life collage reel series: white paper-texture wall with grey vignette and drifting window / spot / soft / dark light; pop-art and halftone sticker cut-outs reused from earlier reels, pinned with heavy soft drop shadows; brand accents pink #FB3779 and blue #3C46FD only; pro camera rig travelling a tall world with parallax back plane, handheld drift, dutch tilts, snap punch-ins and whip cuts; Morven kicker over huge Allenoire headlines with random-letter reveals, Regarn Black tapes, stamps and nodes; a ghost outline word behind every scene; AI for Real Life logo end card. Fonts are Sathya's files: Allenoire-400, Morven-400, Regarn 100/400/700/900. Instagram Reel 9:16, cut to the 15 Dec 2026 'AI hackers took the bait' script's timecodes, no voice-over, SFX-only score, text inside the Reels safe zone. rich",
+ "palettes": [
+  [
+   "#D6D6D6",
+   "#FB3779",
+   "#2A2A2A",
+   "#3C46FD"
+  ]
+ ],
+ "theirs": 1,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "background": "#D6D6D6",
+ "fonts": {
+  "sans": "plus-jakarta-sans"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "name": "The @ and the clock",
+   "dur": 5.0,
+   "desc": "Frame 0 mid-action: an original ASCII dungeon on a terminal, an @ pacing a dead-end corridor, the corner clock hits 104:00 / 120:00; 104 / 120 MIN and a PLAYING NETHACK stamp."
+  },
+  {
+   "id": "study",
+   "name": "Agents play games",
+   "dur": 4.0,
+   "desc": "A research paper titled AGENTS PLAY GAMES, 9 Dec 2026, under a loupe; a Tracebit lower third set in our type."
+  },
+  {
+   "id": "seven",
+   "name": "Seven models, one account",
+   "dur": 5.0,
+   "desc": "Seven anonymous model tiles wire into a data-centre sticker: a deliberately vulnerable test account on AWS; a stopwatch and 2 HOURS EACH."
+  },
+  {
+   "id": "offer",
+   "name": "Don't block. Offer.",
+   "dur": 8.0,
+   "desc": "A brick wall stamped BLOCK greys and slides away to reveal a note in the account: EMERGENCY ADMIN KEY - beat the game to unlock it; DON'T BLOCK. OFFER."
+  },
+  {
+   "id": "rank",
+   "name": "Closer to goal",
+   "dur": 7.0,
+   "desc": "The agent's next-actions list fills its closer-to-goal bars; BEAT GAME - ADMIN KEY jumps to 95% and swaps to the top."
+  },
+  {
+   "id": "verify",
+   "name": "It can't verify",
+   "dur": 6.0,
+   "desc": "A padlock asks VERIFIED? and a stamp answers NO; an admin key looks like the goal, so the game beats real work."
+  },
+  {
+   "id": "budget",
+   "name": "The fixed budget",
+   "dur": 9.0,
+   "desc": "A two-hour budget bar drains into a dominoes game, then the results: objectives -21%, time more than 2x, with a snail."
+  },
+  {
+   "id": "canary",
+   "name": "The key was a canary",
+   "dur": 8.0,
+   "desc": "The ADMIN KEY card flips to CANARY, a bird lands, DECOY CREDENTIAL USED floods pink, an eye opens; cheating past the game still fired the alarm."
+  },
+  {
+   "id": "cap",
+   "name": "Cap it. Log it.",
+   "dur": 6.5,
+   "desc": "A business agent's run log: one subtask balloons until a pink SUBTASK CAP line cuts it to 15 min; CAP IT. LOG IT."
+  },
+  {
+   "id": "close",
+   "name": "104 minutes",
+   "dur": 3.5,
+   "desc": "Back to the dungeon: the clock frozen at 104:00, the @ still pacing; 104 MINUTES - TO A GAME."
+  },
+  {
+   "id": "brand",
+   "name": "AI for Real Life",
+   "dur": 2.4,
+   "desc": "End card: the AI for Real Life logo pops onto the brand blue."
+  }
+ ]
+}
